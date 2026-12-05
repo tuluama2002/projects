@@ -19,10 +19,85 @@
     </nav>
 
     <main>
-        <h2>Why our Ocean(Marawa) Matters?</h2>
-        <p>
-            
-        </p>
+        <h2>Forms</h2>
+        <form action="form.html" method="post" id="signup-form">
+            <fieldset>
+                <legend>Your information</legend>
+                <div class="form-row">
+                    <label for="fullname">Full Name</label>
+                    <input id="fullname" type="text" name="fullname" placeholder="Full Name">
+                </div>
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input id="email" type="email" name="email" value="tuluama2002@byuh.edu">
+                </div>
+                <div class="form-row">
+                    <label for="bdate">Birthday</label>
+                    <input type="date" name="bdate" id="bdate">
+                </div>
+                <div class="form-row">
+                    <label for="password">Password</label>
+                <input id="password" type="password" name="pass" value="808-991-5554">
+                </div>
+                <div class="form-row">
+                    <label for="phone">Phone</label>
+                <input id="phone" type="tel" name="phone" placeholder="phone">
+                </div>
+                <div class="form-row">
+                    <label for="age">Age</label>
+                    <select name="age" id="age">
+                        <option value="blank" label="Select Age">Select Age </option>
+                        <option value="8" label="8-10">8-10</option>
+                        <option value="11" label="11-12">11-12</option>
+                        <option value="13" label="13-15">13-15</option>
+                        <option value="16" label="16-19">16-19</option>
+                        <option value="20" label="20-23">20-23</option>
+                        <option value="24" label="24+">24+</option>
+                    </select>
+                </div>
+
+                <div class="check-row">
+                    <div class="spacer"></div>
+                    <label><input type="checkbox" name="remember">Remember Me?</label>
+
+                </div>
+                <div class="check-row">
+                    <div class="spacer"></div>
+                    <label><input type="radio" name="gender" value="male">Male</label>
+                </div>
+                <div class="check-row">
+                    <div class="spacer"></div>
+                    <label><input type="radio" name="gender" value="Female">Female</label>
+                </div>
+               
+              
+            </fieldset>
+        
+            <fieldset>
+                <legend>club service</legend>
+                <div class="form-row">
+                    <label for="service">Service Type</label>
+                     <Select name="service" id="service">
+                        <option value="blank"></option>
+                        <option value="blood donation">Blood donation</option>
+                        <option value="trash pick-up">Trash pick-up</option>
+                        <option value="Car wash">Car wash</option>
+                    </Select>
+                </div>
+
+                <div class="form-row">
+                    <label for="comments">Comments</label>
+                    <textarea name="comments" id="comments"></textarea>
+                </div>            
+            </fieldset>
+                <div class="check-row">
+                    <div class="spacer"></div>
+                    <button type="submit">Sign up</button>
+                    <p id="success-message"></p>
+                </div>
+                <div id ="message"></div>
+        </form>    
+    </main>
     </main>
 
     <footer>
