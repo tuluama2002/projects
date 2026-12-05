@@ -75,3 +75,56 @@ footer{
     text-align:center;
     padding:12px;  
 }
+
+.form-row, .check-row{
+    margin: 10px 0;
+    display:flex;
+    gap:10px;
+    
+}
+
+.row{
+    display:flex;
+    align-items:center;
+    margin-bottom:14px;
+}
+.row > label:not(.inline),.lab{
+    width:130px;
+    flex-shrink:0;
+    font-weight:bold;
+}
+
+.form-row label{
+    width:150px;
+    text-align:right;
+    
+}
+
+#schedule th, #schedule td {
+    border: 1px solid black;
+    
+    
+}
+
+table {
+  border-collapse: collapse;
+  border-spacing: 10px;
+}
+
+th {
+  background-color: navy;
+  color: white;
+}
+
+#schedule tbody tr:first-child{
+    font-weight: bold;
+}
+
+#schedule tbody tr:nth-child(even){
+    background-color: #cdedff;
+}
+
+#schedule tbody tr:nth-child(3){
+
+    border-color: rgb(94, 3, 3);
+}
